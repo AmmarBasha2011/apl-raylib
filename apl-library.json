@@ -1,18 +1,19 @@
 {
-  "name": "raylib",
-  "version": "1.0.0",
-  "title": "مكتبة raylib للغة APL",
-  "description": "مكتبة raylib للألعاب. كلمات عربية للغة APL تلف حزمة raylib.",
-  "entry": "raylib_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "raylib"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "raylib"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-raylib"
+ "name": "raylib",
+ "version": "1.0.0",
+ "title": "مكتبة raylib للغة APL",
+ "description": "مكتبة raylib للألعاب. كلمات عربية للغة APL تلف حزمة raylib.",
+ "entry": "raylib_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "raylib"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "raylib"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-raylib",
+ "package": "raylib"
 }
